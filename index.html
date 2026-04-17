@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>蒂蒂創意娛樂｜危機公關處理・24H 止血・聲量控管・品牌修復</title>
-  <meta name="description" content="蒂蒂創意娛樂｜危機止血、聲量與搜尋修復。0981262815、LINE 加好友可談。">
+  <title>危機公關處理・24H 止血・聲量控管・品牌修復</title>
+  <meta name="description" content="危機止血、聲量與搜尋修復。0981262815、LINE 加好友可談。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #121417;
-      --surface: #1b1f24;
-      --surface-2: #242a31;
-      --text: #f5f7fa;
-      --muted: #c4ccd6;
-      --danger: #a30019;
-      --danger-2: #d01231;
-      --line: #303844;
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-2: #f1f4f8;
+      --text: #182230;
+      --muted: #4f5d70;
+      --danger: #b0102b;
+      --danger-2: #d31937;
+      --line: #dde4ee;
       --max: 1120px;
       --radius: 14px;
-      --shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.09);
     }
 
     * {
@@ -31,7 +31,7 @@
       margin: 0;
       padding: 0;
       font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
-      background: linear-gradient(180deg, #121417 0%, #1a1f25 100%);
+      background: linear-gradient(180deg, #fbfcfe 0%, #f3f6fb 100%);
       color: var(--text);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
@@ -53,42 +53,54 @@
     }
 
     main .section:nth-of-type(even) {
-      background: rgba(255, 255, 255, 0.02);
+      background: linear-gradient(180deg, #f8fafc 0%, #f2f5fa 100%);
     }
 
     .section-head {
       max-width: 720px;
       margin-bottom: 40px;
+      margin-inline: auto;
+      text-align: center;
     }
 
     .section-head.wide {
       max-width: 880px;
     }
 
+    .section-head.center-head {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .section-head.center-head .section-lead {
+      margin-inline: auto;
+    }
+
     .eyebrow {
       display: inline-block;
       padding: 5px 12px;
-      border: 1px solid #7a2231;
+      border: 1px solid #f2c7cf;
       border-radius: 999px;
-      color: #e8b4bc;
+      color: #ab122b;
       letter-spacing: 0.06em;
       font-size: 0.78rem;
       font-weight: 600;
       margin-bottom: 16px;
-      background: rgba(163, 0, 25, 0.14);
+      background: rgba(176, 16, 43, 0.09);
     }
 
     .section-lead {
       margin: 12px 0 0;
-      font-size: 0.98rem;
-      color: #9ca8b8;
-      line-height: 1.65;
+      font-size: clamp(1.06rem, 1.25vw, 1.16rem);
+      color: #59677a;
+      line-height: 1.72;
       font-weight: 400;
       max-width: 38em;
+      margin-inline: auto;
     }
 
     .section-head h2 {
-      color: #f2f5f9;
+      color: #131c2a;
     }
 
     h1, h2, h3 {
@@ -98,23 +110,25 @@
     }
 
     h1 {
-      font-size: clamp(1.85rem, 4vw, 3.15rem);
+      font-size: clamp(2.3rem, 5vw, 3.9rem);
       font-weight: 800;
     }
 
     h2 {
-      font-size: clamp(1.45rem, 2.5vw, 2.05rem);
+      font-size: clamp(1.85rem, 3.2vw, 2.7rem);
       font-weight: 700;
       max-width: 760px;
     }
 
     h3 {
-      font-size: 1.125rem;
+      font-size: clamp(1.28rem, 1.75vw, 1.48rem);
       font-weight: 700;
     }
 
     p {
       margin: 0 0 12px;
+      font-size: 1.05rem;
+      line-height: 1.75;
       color: var(--muted);
     }
 
@@ -123,7 +137,7 @@
       font-weight: 600;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: #8b98a8;
+      color: #66768b;
       margin-bottom: 14px;
     }
 
@@ -133,24 +147,24 @@
       font-size: clamp(1.15rem, 2.2vw, 1.45rem);
       font-weight: 600;
       letter-spacing: 0.02em;
-      color: #e8ecf2;
+      color: #2b3a4d;
       line-height: 1.35;
     }
 
     .hero h1 .line-accent em {
       font-style: normal;
-      color: #ff8a9a;
+      color: #c51431;
     }
 
     .hero-kw {
-      color: #ffc8d2;
+      color: #c51431;
       font-weight: 900;
       font-size: 1.12em;
       letter-spacing: -0.03em;
     }
 
     .hl {
-      color: #ffc8d2;
+      color: #c51431;
       font-weight: 800;
     }
 
@@ -161,7 +175,7 @@
 
     .metric p .hl {
       font-weight: 700;
-      color: #e8ecf2;
+      color: #a20f27;
     }
 
     .tight-p {
@@ -173,9 +187,9 @@
     .hero {
       padding: 96px 0 84px;
       background:
-        radial-gradient(70% 120% at 100% 0%, rgba(163, 0, 25, 0.22), transparent 55%),
-        radial-gradient(75% 120% at 0% 100%, rgba(163, 0, 25, 0.14), transparent 60%),
-        linear-gradient(180deg, #14181d 0%, #1c2128 100%);
+        radial-gradient(70% 120% at 100% 0%, rgba(176, 16, 43, 0.12), transparent 55%),
+        radial-gradient(75% 120% at 0% 100%, rgba(176, 16, 43, 0.08), transparent 60%),
+        linear-gradient(180deg, #ffffff 0%, #f5f8fc 100%);
       border-bottom: 1px solid var(--line);
     }
 
@@ -186,28 +200,47 @@
       align-items: center;
     }
 
+    .hero-copy {
+      text-align: center;
+    }
+
     .hero-subtitle {
-      font-size: clamp(0.98rem, 1.65vw, 1.12rem);
+      font-size: clamp(1.08rem, 1.95vw, 1.3rem);
       margin: 18px 0 18px;
-      color: #aeb8c8;
-      max-width: 28em;
-      line-height: 1.65;
+      color: #5a687c;
+      max-width: 34em;
+      line-height: 1.68;
+      margin-inline: auto;
+    }
+
+    .hero-subtitle .subline {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .hero-subtitle .subline:last-child {
+      margin-bottom: 0;
     }
 
     .hero-list {
       list-style: none;
       margin: 0 0 24px;
       padding: 0;
-      border-left: 2px solid rgba(208, 18, 49, 0.55);
-      padding-left: 18px;
+      max-width: 32em;
+      margin-inline: auto;
+      text-align: center;
     }
 
     .hero-list li {
       margin-bottom: 10px;
-      color: #d8e0eb;
-      font-size: 0.96rem;
-      position: relative;
-      line-height: 1.6;
+      color: #3a4b60;
+      font-size: 1.08rem;
+      line-height: 1.72;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+      border: 1px solid #e9d0d6;
+      border-radius: 14px;
+      padding: 14px 18px;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
     }
 
     .hero-list li:last-child {
@@ -215,8 +248,8 @@
     }
 
     .hero-card {
-      background: linear-gradient(145deg, #222831 0%, #171b21 100%);
-      border: 1px solid #3d4754;
+      background: linear-gradient(145deg, #ffffff 0%, #f3f6fb 100%);
+      border: 1px solid #dde5ef;
       border-left: 4px solid var(--danger-2);
       border-radius: var(--radius);
       padding: 28px 26px;
@@ -232,7 +265,7 @@
       right: 0;
       width: 120px;
       height: 120px;
-      background: radial-gradient(circle, rgba(208, 18, 49, 0.12) 0%, transparent 70%);
+      background: radial-gradient(circle, rgba(176, 16, 43, 0.1) 0%, transparent 70%);
       pointer-events: none;
     }
 
@@ -240,7 +273,7 @@
       font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.12em;
-      color: #ff9aab;
+      color: #b1102a;
       margin-bottom: 10px;
     }
 
@@ -258,6 +291,7 @@
       flex-wrap: wrap;
       gap: 12px;
       margin-top: 22px;
+      justify-content: center;
     }
 
     .btn {
@@ -267,7 +301,7 @@
       padding: 14px 22px;
       border-radius: 11px;
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 1.03rem;
       letter-spacing: 0.02em;
       border: 1px solid transparent;
       transition: all 0.18s ease;
@@ -286,13 +320,13 @@
 
     .btn-secondary {
       background: transparent;
-      border-color: #738090;
-      color: #f0f3f8;
+      border-color: #c7d2e0;
+      color: #253549;
     }
 
     .btn-secondary:hover {
-      border-color: #c2ccd8;
-      color: #ffffff;
+      border-color: #9daec2;
+      color: #1a2738;
     }
 
     .grid-2 {
@@ -304,7 +338,7 @@
 
     .card {
       background: var(--surface);
-      border: 1px solid #36404d;
+      border: 1px solid #dbe3ed;
       border-radius: var(--radius);
       padding: 22px 22px 20px;
       transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
@@ -312,23 +346,23 @@
 
     .card:hover {
       transform: translateY(-3px);
-      border-color: #556070;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
+      border-color: #b6c4d5;
+      box-shadow: 0 12px 30px rgba(20, 31, 50, 0.1);
     }
 
     .pain-card .pain-num {
       font-size: 2rem;
       font-weight: 900;
       line-height: 1;
-      color: rgba(255, 255, 255, 0.06);
+      color: rgba(176, 16, 43, 0.12);
       margin-bottom: 8px;
       letter-spacing: -0.04em;
     }
 
     .pain-card h3 {
-      font-size: 1.05rem;
+      font-size: 1.28rem;
       margin-bottom: 10px;
-      color: #f0f4f8;
+      color: #1a2536;
     }
 
     .pain-card .pain-note {
@@ -336,7 +370,7 @@
       margin-top: 12px;
       font-size: 0.72rem;
       letter-spacing: 0.04em;
-      color: #7d8a9a;
+      color: #78879a;
       font-weight: 600;
     }
 
@@ -344,12 +378,15 @@
       margin-top: 32px;
       padding: 20px 24px;
       border-left: 4px solid var(--danger-2);
-      background: linear-gradient(90deg, rgba(163, 0, 25, 0.18) 0%, rgba(163, 0, 25, 0.04) 100%);
+      background: linear-gradient(90deg, rgba(176, 16, 43, 0.14) 0%, rgba(176, 16, 43, 0.03) 100%);
       border-radius: 12px;
-      color: #ffd2da;
+      color: #a20f27;
       font-weight: 700;
-      font-size: 1.05rem;
+      font-size: 1.2rem;
       letter-spacing: 0.02em;
+      text-align: center;
+      max-width: 680px;
+      margin-inline: auto;
     }
 
     .solution-grid {
@@ -361,7 +398,7 @@
 
     .solution-card {
       background: var(--surface);
-      border: 1px solid #36404d;
+      border: 1px solid #dbe3ed;
       border-top: 3px solid var(--danger-2);
       border-radius: var(--radius);
       padding: 26px 22px 24px;
@@ -375,7 +412,7 @@
       right: 14px;
       font-size: 3.5rem;
       font-weight: 900;
-      color: rgba(255, 255, 255, 0.04);
+      color: rgba(176, 16, 43, 0.08);
       line-height: 1;
       pointer-events: none;
     }
@@ -384,15 +421,15 @@
       position: relative;
       margin-bottom: 14px;
       padding-bottom: 12px;
-      border-bottom: 1px solid #343d48;
+      border-bottom: 1px solid #e3e9f1;
     }
 
     .solution-card .phase {
       display: block;
-      font-size: 0.72rem;
+      font-size: 0.8rem;
       font-weight: 700;
       letter-spacing: 0.1em;
-      color: #ff9aab;
+      color: #b1102a;
       margin-bottom: 6px;
     }
 
@@ -400,7 +437,7 @@
     .plan ul {
       margin: 0;
       padding-left: 18px;
-      color: #e4ebf3;
+      color: #33465b;
     }
 
     .solution-card li,
@@ -411,8 +448,8 @@
     .closing {
       margin-top: 16px;
       padding-top: 12px;
-      border-top: 1px dashed #3d4754;
-      color: #e8aeb8;
+      border-top: 1px dashed #ccd6e3;
+      color: #a40f28;
       font-weight: 700;
       font-size: 0.88rem;
       line-height: 1.5;
@@ -420,8 +457,8 @@
 
     .diff-box {
       margin-top: 32px;
-      background: linear-gradient(165deg, #232a33 0%, #171b21 55%);
-      border: 1px solid #404a56;
+      background: linear-gradient(165deg, #ffffff 0%, #f4f7fb 55%);
+      border: 1px solid #dbe3ed;
       border-radius: var(--radius);
       padding: 32px 28px;
     }
@@ -437,7 +474,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #d01231;
+      color: #c21431;
       font-size: 1.5rem;
       font-weight: 300;
       opacity: 0.85;
@@ -451,7 +488,7 @@
       font-size: 0.85rem;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      color: #8b98a8;
+      color: #6c7b90;
       margin-bottom: 14px;
     }
 
@@ -459,12 +496,12 @@
       margin-top: 22px;
       padding: 16px 20px;
       text-align: center;
-      border: 1px solid #5c2430;
+      border: 1px solid #e9b9c2;
       border-radius: 12px;
-      color: #ffd0d8;
-      background: rgba(163, 0, 25, 0.1);
+      color: #991126;
+      background: rgba(176, 16, 43, 0.07);
       font-weight: 700;
-      font-size: clamp(1rem, 2.4vw, 1.2rem);
+      font-size: clamp(1.2rem, 2.8vw, 1.5rem);
       letter-spacing: 0.02em;
       line-height: 1.45;
     }
@@ -482,7 +519,7 @@
 
     .metric {
       background: var(--surface);
-      border: 1px solid #36404d;
+      border: 1px solid #dbe3ed;
       border-radius: 12px;
       padding: 22px 20px;
       text-align: center;
@@ -493,14 +530,14 @@
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: #8b98a8;
+      color: #6d7c90;
       margin-bottom: 8px;
     }
 
     .metric strong {
       display: block;
-      font-size: clamp(1.75rem, 3vw, 2.1rem);
-      color: #ffffff;
+      font-size: clamp(2.05rem, 3.8vw, 2.7rem);
+      color: #182230;
       margin-bottom: 8px;
       font-weight: 800;
       letter-spacing: -0.03em;
@@ -520,7 +557,7 @@
 
     .state {
       background: var(--surface-2);
-      border: 1px solid #36404d;
+      border: 1px solid #dbe3ed;
       border-radius: 12px;
       padding: 18px;
     }
@@ -548,8 +585,8 @@
     }
 
     .state.before .state-tag {
-      background: rgba(142, 38, 54, 0.25);
-      color: #ffb3be;
+      background: rgba(176, 16, 43, 0.12);
+      color: #9b1128;
     }
 
     .state.after .state-tag {
@@ -567,7 +604,7 @@
 
     .plan {
       background: var(--surface);
-      border: 1px solid #36404d;
+      border: 1px solid #dbe3ed;
       border-radius: var(--radius);
       padding: 22px;
       display: flex;
@@ -583,20 +620,20 @@
       font-size: 0.78rem;
       font-weight: 700;
       letter-spacing: 0.04em;
-      color: #ffc8d2;
-      background: rgba(163, 0, 25, 0.16);
-      border: 1px solid #7a2231;
+      color: #a9122a;
+      background: rgba(176, 16, 43, 0.09);
+      border: 1px solid #eabcc5;
     }
 
     .plan .plan-for {
       font-size: 0.88rem;
-      color: #9aa7b8;
+      color: #6f7e92;
       margin-bottom: 4px;
     }
 
     .plan .plan-hook {
-      font-size: 0.95rem;
-      color: #d3dbe6;
+      font-size: 1.05rem;
+      color: #3b4d62;
       font-weight: 600;
       margin-bottom: 8px;
       min-height: auto;
@@ -615,8 +652,8 @@
       padding: 84px 0 96px;
       text-align: center;
       background:
-        radial-gradient(80% 100% at 50% 0%, rgba(163, 0, 25, 0.24), transparent 55%),
-        #151a20;
+        radial-gradient(80% 100% at 50% 0%, rgba(176, 16, 43, 0.12), transparent 55%),
+        #f7f9fc;
     }
 
     .cta-panel {
@@ -624,8 +661,8 @@
       margin: 0 auto;
       padding: 36px 32px;
       border-radius: 18px;
-      background: linear-gradient(180deg, #1f242c, #171b21);
-      border: 1px solid #36404d;
+      background: linear-gradient(180deg, #ffffff, #f4f7fb);
+      border: 1px solid #dbe3ed;
       box-shadow: var(--shadow);
     }
 
@@ -638,7 +675,7 @@
     .cta .cta-sub {
       margin: 10px auto 0;
       max-width: 26em;
-      color: #9aa7b8;
+      color: #627287;
       font-size: 0.95rem;
       line-height: 1.6;
     }
@@ -646,40 +683,41 @@
     .contact-info {
       margin-top: 18px;
       padding-top: 14px;
-      border-top: 1px solid #36404d;
+      border-top: 1px solid #dbe3ed;
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
       gap: 12px 18px;
-      color: #d3dbe6;
+      color: #495b72;
       font-weight: 600;
     }
 
     .contact-info a {
-      color: #f4f7fb;
-      border-bottom: 1px dashed #7a2231;
+      color: #23364d;
+      border-bottom: 1px dashed #bf1733;
     }
 
     .warning {
-      color: #ffc7d1;
+      color: #a11129;
       font-weight: 700;
+      font-size: 1.12rem;
       margin-bottom: 18px;
     }
 
     footer {
       padding: 24px 0 34px;
-      color: #9aa7b8;
+      color: #617287;
       font-size: 0.92rem;
       text-align: center;
     }
 
     footer a {
-      color: #c8d4e4;
-      border-bottom: 1px dashed #7a2231;
+      color: #374c65;
+      border-bottom: 1px dashed #bf1733;
     }
 
     footer a:hover {
-      color: #ffffff;
+      color: #a11129;
     }
 
     @media (max-width: 980px) {
@@ -711,17 +749,23 @@
       .section {
         padding: 64px 0;
       }
+
+      .hero-copy {
+        text-align: center;
+      }
     }
   </style>
 </head>
 <body>
   <header class="hero">
     <div class="container hero-grid">
-      <div>
-        <p class="brand-kicker">蒂蒂創意娛樂</p>
+      <div class="hero-copy">
         <span class="eyebrow">危機公關｜24 小時接線</span>
         <h1>負評、爆料、新聞一起燒？<span class="line-accent"><br>先<span class="hero-kw">止血</span>，再拿回<span class="hero-kw">搜尋首頁</span>與<span class="hero-kw">說法</span></span></h1>
-        <p class="hero-subtitle">聲明誰都會寫；<br>你要的是<strong class="hl">擴散停下來、首頁別再難看</strong>。<br>電話或 LINE，當天可談。</p>
+        <p class="hero-subtitle">
+          <span class="subline">聲明誰都會寫，重點是<strong class="hl">局面能不能先穩住</strong>。</span>
+          <span class="subline">你要的是<strong class="hl">擴散停下來、首頁別再難看</strong>，電話或 LINE 當天可談。</span>
+        </p>
         <ul class="hero-list">
           <li><span class="hero-kw">72 小時</span>內把火勢壓到能談——<br>再晚，通常是搜尋與截圖先替你定案。</li>
         </ul>
@@ -742,7 +786,7 @@
   <main>
     <section class="section">
       <div class="container">
-        <div class="section-head wide">
+        <div class="section-head wide center-head">
           <span class="eyebrow">你可能正在經歷</span>
           <h2>出事時，往往不是單一則貼文，<br>是<span class="hl">擴散速度</span>贏了你</h2>
           <p class="section-lead">等你對完稿，<br>搜尋與社群往往已幫你寫好結尾。</p>
@@ -779,7 +823,7 @@
 
     <section class="section">
       <div class="container">
-        <div class="section-head wide">
+        <div class="section-head wide center-head">
           <span class="eyebrow">怎麼做</span>
           <h2>三段：<br><span class="hl">預防</span> → <span class="hl">處理</span> → <span class="hl">修復</span></h2>
           <p class="section-lead">每一段只做該做的事。<br>不堆模糊承諾。</p>
@@ -822,7 +866,7 @@
 
     <section class="section">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head right-head">
           <span class="eyebrow">差在哪</span>
           <h2>發稿救不了<br><span class="hl">首頁</span></h2>
           <p class="section-lead">我們看的是：<br>搜尋長相、聲量曲線、<br>客戶還願不願意信你。</p>
@@ -839,7 +883,7 @@
             </article>
             <div class="diff-arrow" aria-hidden="true">→</div>
             <article class="card">
-              <h3>蒂蒂創意娛樂</h3>
+              <h3>我們的做法</h3>
               <ul>
                 <li>搜尋＋聲量一起處理</li>
                 <li>先定外界要看到什麼</li>
@@ -854,7 +898,7 @@
 
     <section class="section">
       <div class="container">
-        <div class="section-head wide">
+        <div class="section-head wide center-head">
           <span class="eyebrow">目標區間</span>
           <h2>數字是參考，<br><span class="hl">個案會變</span></h2>
           <p class="section-lead">實際看產業、事件強度與媒體環境。<br>重點是事前對齊——要追什麼。</p>
@@ -894,7 +938,7 @@
 
     <section class="section">
       <div class="container">
-        <div class="section-head wide">
+        <div class="section-head wide right-head">
           <span class="eyebrow">方案</span>
           <h2>火大就<span class="hl">上強度</span>，<br>不必一開始就全開</h2>
           <p class="section-lead">可先談 15 分鐘。<br>依現況建議從哪切入。</p>
@@ -956,7 +1000,7 @@
   </section>
 
   <footer>
-    <div class="container">© 2026 蒂蒂創意娛樂｜0981262815｜akirafudo0515@gmail.com｜<a href="https://line.me/R/ti/p/~200000515" target="_blank" rel="noopener noreferrer">LINE 加好友</a></div>
+    <div class="container">© 2026｜0981262815｜akirafudo0515@gmail.com｜<a href="https://line.me/R/ti/p/~200000515" target="_blank" rel="noopener noreferrer">LINE 加好友</a></div>
   </footer>
 </body>
 </html>
